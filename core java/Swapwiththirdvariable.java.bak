@@ -1,0 +1,16 @@
+import java.util.Scanner;
+class Swapwiththirdvariable 
+{
+	public static void main(String[] args) 
+	{
+		int a,b,swap;
+		System.out.println("enter the values a and b");
+		Scanner sc=new Scanner(System.in);
+        a=sc.nextInt();
+		b=sc.nextInt();
+		swap=a;
+		a=b;
+		b=a;
+		System.out.println("a ="+a+"     "+"b="+b);
+	}
+}

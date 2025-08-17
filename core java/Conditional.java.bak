@@ -1,0 +1,13 @@
+class Conditional 
+{
+	public static void main(String[] args) 
+	{
+		 int a=10,int b=20;
+		 int res =a>b?a:b;
+	     int res1=a<b?a:b;
+		 int res2=a<=?a:b;
+		 System.out.println(res);
+		 System.out.println(res1);
+		 System.out.println(res2);
+	}
+}
